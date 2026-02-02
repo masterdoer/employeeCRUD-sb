@@ -1,0 +1,6 @@
+com\training\EmployeeCrudApplication.class
+com\training\model\Employee.class
+com\training\service\EmployeeService.class
+com\training\config\CorsConfig.class
+com\training\db\EmployeeRepository.class
+com\training\ui\EmployeeController.class
